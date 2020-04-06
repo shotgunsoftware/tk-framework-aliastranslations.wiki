@@ -1,0 +1,3 @@
+# v0.1.0
+
+This is the first release of tk-framework-aliastranslations. This framework contains utilities to help translating Alias files and related generic 3D file formats. This functionality used to reside in the Alias engine.
