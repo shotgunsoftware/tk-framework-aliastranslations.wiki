@@ -1,3 +1,7 @@
+# v0.2.1
+
+Replacing shotgunsoftware urls with Autodesk Knowledge Network and ShotGrid Developer Documentation pages.
+
 # v0.2.0
 
 * Renames Shotgun to ShotGrid.
