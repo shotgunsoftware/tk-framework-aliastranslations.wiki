@@ -1,3 +1,8 @@
+# v0.2.3
+**2023-Feb-03**
+
+* Enable CATPart Publish using tk-multi-bg-publish
+
 # v0.2.2
 
 Updated brand icons.
