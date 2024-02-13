@@ -1,3 +1,13 @@
+# v0.2.4
+**2024-Feb-13**
+
+* Bug fix and improvement that provides option to specify translator.
+
+**Details**
+
+* Perform translation locally, then copy output to destination to avoid file I/O permission errors.
+* Option to specify which translator using environment variables.
+
 # v0.2.3
 **2023-Feb-03**
 
