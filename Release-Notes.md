@@ -1,7 +1,7 @@
 # v0.2.4
 **2024-Feb-13**
 
-* Bug fix and improvement that provides option to specify translator.
+Bug fix and improvement that provides option to specify translator.
 
 **Details**
 
