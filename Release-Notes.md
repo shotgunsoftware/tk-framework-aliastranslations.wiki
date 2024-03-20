@@ -1,3 +1,8 @@
+# v0.3.0
+**2024-Mar-26**
+
+Rebranding component for Flow Production Tracking
+
 # v0.2.4
 **2024-Feb-13**
 
